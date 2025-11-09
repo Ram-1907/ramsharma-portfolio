@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ram Sharma — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Ram Sharma</a>
+
+      <!-- Hamburger for mobile -->
+      <button id="nav-toggle" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home" class="nav-link" data-link>Home</a></li>
+          <li><a href="#about" class="nav-link" data-link>About</a></li>
+          <li><a href="#skills" class="nav-link" data-link>Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-link>Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-link>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero" tabindex="-1">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <h1>Hello — I'm <span class="accent">Ram Sharma</span></h1>
+            <p class="lead">I’m a student passionate about technology, design, and web development. I enjoy building clean, user-friendly websites and learning new tools every day.</p>
+            <p><a class="btn" href="#projects">See my projects</a></p>
+          </div>
+          <div class="hero-photo" aria-hidden="true">
+            <img src="https://via.placeholder.com/320" alt="Profile photo of Ram Sharma" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About Me</h2>
+        <p>My name is <strong>Ram Sharma</strong>. I am a dedicated and creative student with a strong interest in web technologies and digital design. I enjoy exploring new ideas, experimenting with different tools, and improving my coding and problem-solving skills.</p>
+        <p>I aim to become a professional web developer who can create efficient, responsive, and visually appealing websites that solve real-world problems. I’m also passionate about teamwork, continuous learning, and using technology for a positive impact.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section light" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>HTML &amp; CSS</h3>
+            <p>Strong understanding of semantic HTML and modern CSS for creating responsive and visually engaging web pages.</p>
+          </div>
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Experience with JavaScript fundamentals, DOM manipulation, and interactive user interfaces for web applications.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Web Design</h3>
+            <p>Knowledge of layout design, typography, and color theory to craft user-friendly and accessible websites.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Version Control (Git &amp; GitHub)</h3>
+            <p>Comfortable using Git for tracking changes and collaborating on projects through GitHub repositories.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Communication &amp; Teamwork</h3>
+            <p>Strong communication and collaboration skills, essential for working effectively in team environments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card" tabindex="0" data-project='{"title":"Personal Portfolio Website","desc":"A responsive and interactive personal portfolio website built using HTML, CSS, and JavaScript.","image":"https://via.placeholder.com/640x360","link":"#"}'>
+            <img src="https://via.placeholder.com/640x360" alt="Screenshot of Portfolio Website" />
+            <div class="project-card-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>A modern, responsive website to showcase my work and skills.</p>
+              <div class="card-actions">
+                <button class="btn open-project" aria-haspopup="dialog">Details</button>
+                <a class="btn ghost" href="#" target="_blank" rel="noopener">Live</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project='{"title":"Student Attendance App","desc":"A simple web app for managing and tracking student attendance using HTML, CSS, and JavaScript.","image":"https://via.placeholder.com/640x360","link":"#"}'>
+            <img src="https://via.placeholder.com/640x360" alt="Screenshot of Student Attendance App" />
+            <div class="project-card-body">
+              <h3>Student Attendance App</h3>
+              <p>A simple tool for teachers and students to track attendance efficiently.</p>
+              <div class="card-actions">
+                <button class="btn open-project" aria-haspopup="dialog">Details</button>
+                <a class="btn ghost" href="#" target="_blank" rel="noopener">Repo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section light" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Contact</h2>
+        <p>If you’d like to connect, collaborate, or just say hello, feel free to reach out!</p>
+        <p>Email: <a href="mailto:ramsharma@example.com">ramsharma@example.com</a></p>
+        <form id="contact-form" class="contact-form" onsubmit="return false" aria-label="Contact form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <div>
+            <button class="btn" type="submit">Send (demo)</button>
+            <small style="display:block;margin-top:8px;color:#666;">This form is for demo purposes only.</small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close project details">&times;</button>
+      <h3 id="modal-title">Project Title</h3>
+      <img id="modal-image" src="" alt="" />
+      <p id="modal-desc"></p>
+      <p><a id="modal-link" class="btn" href="#" target="_blank" rel="noopener">Open project</a></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ram Sharma — Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
